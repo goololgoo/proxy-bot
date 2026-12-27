@@ -50,6 +50,7 @@ MTPROTO_CHANNELS = [
     "ProxyWR",
     "P500Y",
     "ProxyMTProto",
+    "WebProxyZ",
     "webproxy"
 ]
 
@@ -889,7 +890,6 @@ def get_random_header_footer(
 اگر سرعت خوبی داشت برای دوستانت بفرست
 نظراتت رو بنویس 👇
 
-#v2ray #فیلترشکن #پروکسی #MahsaNG #Hiddify
 @goololgoo
 @goololgoo_group
 """,
@@ -900,7 +900,6 @@ def get_random_header_footer(
 
 برای دانلود آخرین نسخه برنامه‌ها به پست پین‌شده سر بزن
 
-#v2ray #فیلترشکن #اینترنت_آزاد #ایرانسل #همراه‌اول
 @goololgoo
 """,
 
@@ -910,7 +909,6 @@ def get_random_header_footer(
 
 با دوستات به اشتراک بگذار ♻️
 
-#پروکسی #فیلترشکن #v2rayNG #اینترنت_مجانی
 @goololgoo
 @goololgoo_group
 """
@@ -953,7 +951,6 @@ def get_random_header_footer(
 
 اگر خوب کار کرد برای بقیه هم بفرست
 
-#MTProto #پروکسی_تلگرام #فیلترشکن #تلگرام
 @goololgoo
 @goololgoo_group
 """,
@@ -964,7 +961,6 @@ def get_random_header_footer(
 
 سوالی داشتی تو گروه مطرح کن
 
-#پروکسی #تلگرام #ایرانسل #همراه‌اول #MTProto
 @goololgoo
 """,
 
@@ -972,7 +968,6 @@ def get_random_header_footer(
 اگر قطع شد پروکسی بعدی رو تست کن
 با دوستات به اشتراک بگذار ♻️
 
-#فیلترشکن #پروکسی_تلگرام #v2ray #اینترنت_آزاد
 @goololgoo
 @goololgoo_group
 """
